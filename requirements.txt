@@ -1,0 +1,8 @@
+torch==2.15.0
+torchaudio==2.11.1
+onnxruntime==1.32.0
+numpy==2.4.6
+fastapi==0.166.0
+uvicorn[standard]==0.56.0
+python-multipart==0.0.34
+huggingface_hub==2.6.0
